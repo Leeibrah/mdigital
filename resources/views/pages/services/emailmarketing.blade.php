@@ -7,8 +7,16 @@
         <div class="container custom_container">
             <div class="row">
                 <div class="col-lg-12">
-                    <h2>Email Marketing</h2>
-                    <span><a href="{!! route('home') !!}">Home</a> <i class="fa-solid fa-chevron-right"></i> Email Marketing</span>
+                    <h2>
+                        Email Marketing
+                    </h2>
+                    <span>
+                        <a href="{!! route('home') !!}">
+                            Home
+                        </a> 
+                        <i class="fa-solid fa-chevron-right"></i>
+                        Email Marketing
+                    </span>
                 </div>
             </div>
         </div>
