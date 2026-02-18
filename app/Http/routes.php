@@ -78,3 +78,5 @@ $router->group([
     delete('admin/upload/folder', 'UploadController@deleteFolder');
 });
 
+Route::get('/sitemap.xml', 'SitemapController@index');
+Route::get('/news-sitemap.xml', 'SitemapController@news');

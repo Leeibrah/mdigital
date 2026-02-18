@@ -103,3 +103,10 @@
         </div>
     </nav>
 </header>
+
+<a href="https://wa.me/+254742665110" 
+   class="whatsapp-float" 
+   target="_blank">
+   <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" 
+        alt="WhatsApp" width="30">
+</a>

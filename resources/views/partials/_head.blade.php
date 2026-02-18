@@ -32,4 +32,21 @@
     <link rel="stylesheet" href="/css/style.css">
     <!-- Responsive Css -->
     <link rel="stylesheet" href="/css/responsive.css">
+
+    <style>
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 9999;
+        }
+    </style>
 </head>
